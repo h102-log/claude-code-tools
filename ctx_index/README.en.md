@@ -86,8 +86,8 @@ In short: when you need "that thing from earlier" again, it makes finding it fas
 All you need is Python 3.8 or later (real use: 3.12 and 3.14) and Claude Code. There is no package to install.
 
 ```bash
-git clone https://github.com/h102-log/ctx_index.git
-cd ctx_index
+git clone https://github.com/h102-log/claude-code-tools.git
+cd claude-code-tools/ctx_index
 python3 tools/install_hook.py --lang en --dry-run    # preview what changes (writes nothing)
 python3 tools/install_hook.py --lang en              # install
 ```

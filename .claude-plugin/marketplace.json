@@ -1,12 +1,16 @@
 {
-  "name": "handoff",
-  "description": "Marketplace with the single handoff skill / handoff 스킬 하나를 담은 마켓플레이스",
+  "name": "claude-code-tools",
   "owner": { "name": "h102-log" },
   "plugins": [
     {
       "name": "handoff",
-      "source": "./",
+      "source": "./handoff",
       "description": "Write and resume coding-session handoff docs (Next Action Plan, NAP) / 코딩 세션 인수인계 작업지시서(NAP) 작성·재개"
+    },
+    {
+      "name": "speclite",
+      "source": "./spec/speclite",
+      "description": "결정·완료 조건·남은 것을 적는 얇은 스펙"
     }
   ]
 }

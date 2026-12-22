@@ -1,4 +1,4 @@
-name: "사용 환경 보고 / Environment report"
+name: "ctx_index: 사용 환경 보고 / Environment report"
 description: "써 본 환경에서 어땠는지 알려 주세요. 특히 macOS · Linux 실사용과 영어 모드 결과가 필요합니다. / Tell us how it went; macOS and Linux real use and English mode results are most wanted."
 body:
   - type: markdown

@@ -1,4 +1,4 @@
-name: "동작하지 않음 · 버그 / Not working · bug"
+name: "ctx_index: 동작하지 않음 · 버그 / Not working · bug"
 description: "턴이 기록되지 않거나, 압축 뒤 목차가 들어가지 않거나, 오류가 날 때 / Turns are not recorded, no index after a compaction, or errors"
 labels: ["bug"]
 body:

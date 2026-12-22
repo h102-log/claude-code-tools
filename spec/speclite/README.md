@@ -55,9 +55,9 @@ Claude Code 는 `paths`가 붙은 규칙을 **그 파일을 Read·Write·Edit �
 claude --plugin-dir ./speclite                 # 한 세션만 써 보기
 node speclite/scripts/sync.mjs --selftest      # 생성기 자가 점검 (27항목)
 
-# 계속 쓰기 — vibe-coding-lab 루트에 speclite/ 를 두고 .claude-plugin/marketplace.json 의 plugins 에 추가
-{ "name": "speclite", "source": "./speclite", "description": "결정·완료 조건·남은 것을 적는 얇은 스펙" }
-# 그다음 /plugin install speclite@proj3 → 세션 재시작
+# 계속 쓰기 — Claude Code 안에서 두 줄을 실행하고 세션 재시작
+/plugin marketplace add h102-log/claude-code-tools
+/plugin install speclite@claude-code-tools
 ```
 
 `specgate`가 아직 설치돼 있으면 먼저 지운다 — 루트에 `SPEC.md`가 없다는 이유로 소스 Write를 막는다.

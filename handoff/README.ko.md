@@ -1,6 +1,6 @@
 # handoff
 
-[![test](https://github.com/h102-log/handoff/actions/workflows/test.yml/badge.svg)](https://github.com/h102-log/handoff/actions/workflows/test.yml)
+[![test](https://github.com/h102-log/claude-code-tools/actions/workflows/handoff-test.yml/badge.svg)](https://github.com/h102-log/claude-code-tools/actions/workflows/handoff-test.yml)
 
 [English](README.md) | **한국어**
 
@@ -34,8 +34,8 @@ Claude Code v2.1.196 이상, git, python3(표준 라이브러리만 씀), `/bin/
 Claude Code 안에서:
 
 ```text
-/plugin marketplace add h102-log/handoff
-/plugin install handoff@handoff
+/plugin marketplace add h102-log/claude-code-tools
+/plugin install handoff@claude-code-tools
 ```
 
 | 명령 | 하는 일 |
@@ -47,14 +47,15 @@ Claude Code 안에서:
 작업지시서를 쓰고 `/clear` 한 뒤 새 세션에서 재개합니다(plan 모드 권장). "인수인계 써 줘", "이어서 하자"처럼 말로
 요청해도 됩니다.
 
-`/handoff` 로 부르려면 플러그인 대신 개인 스킬로 클론합니다.
+`/handoff` 로 부르려면 플러그인 대신 개인 스킬 폴더로 복사합니다.
 
 ```sh
-git clone https://github.com/h102-log/handoff.git ~/.claude/skills/handoff
+git clone https://github.com/h102-log/claude-code-tools.git
+cp -r claude-code-tools/handoff ~/.claude/skills/handoff
 ```
 
-한 프로젝트에만 쓰려면 그 프로젝트의 `.claude/skills/handoff` 에 클론합니다. 업데이트는
-`git -C ~/.claude/skills/handoff pull` 입니다. 이 문서의 나머지 부분은 명령을 `/handoff` 로 적습니다.
+한 프로젝트에만 쓰려면 그 프로젝트의 `.claude/skills/handoff` 에 복사합니다. 업데이트는
+저장소를 `git pull` 한 뒤 다시 복사합니다. 이 문서의 나머지 부분은 명령을 `/handoff` 로 적습니다.
 
 ## 언제 쓰나
 
@@ -250,8 +251,8 @@ Claude Code(`claude -p`, effort xhigh)로 돌렸고, 실행하는 사람의 `CLA
 
 ## 제거
 
-- 플러그인: `claude plugin uninstall handoff@handoff` 후 `claude plugin marketplace remove handoff`
-- 직접 클론: `~/.claude/skills/handoff`(또는 프로젝트의 `.claude/skills/handoff`)를 지웁니다
+- 플러그인: `claude plugin uninstall handoff@claude-code-tools` 후 `claude plugin marketplace remove claude-code-tools`
+- 직접 복사: `~/.claude/skills/handoff`(또는 프로젝트의 `.claude/skills/handoff`)를 지웁니다
 - 쓰던 저장소마다 본 작업 트리에 `.handoff/` 폴더가 남습니다. 필요 없으면 지웁니다. 0.1.x 를 썼다면 `handoff/` 폴더와
   `.git/info/exclude` 의 `/handoff/**/.*.files` 한 줄도 남아 있습니다.
 

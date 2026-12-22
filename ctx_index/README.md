@@ -86,8 +86,8 @@ A/B 평가는 같은 대화를 훅을 끈 세션과 켠 세션에서 자동 압�
 필요한 것은 Python 3.8 이상(실사용은 3.12 · 3.14)과 Claude Code뿐입니다. 설치할 패키지는 없습니다.
 
 ```bash
-git clone https://github.com/h102-log/ctx_index.git
-cd ctx_index
+git clone https://github.com/h102-log/claude-code-tools.git
+cd claude-code-tools/ctx_index
 python3 tools/install_hook.py --dry-run    # 무엇이 바뀌는지 미리 보기(아무것도 쓰지 않음)
 python3 tools/install_hook.py              # 설치
 ```

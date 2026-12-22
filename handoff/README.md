@@ -1,6 +1,6 @@
 # handoff
 
-[![test](https://github.com/h102-log/handoff/actions/workflows/test.yml/badge.svg)](https://github.com/h102-log/handoff/actions/workflows/test.yml)
+[![test](https://github.com/h102-log/claude-code-tools/actions/workflows/handoff-test.yml/badge.svg)](https://github.com/h102-log/claude-code-tools/actions/workflows/handoff-test.yml)
 
 **English** | [한국어](README.ko.md)
 
@@ -35,8 +35,8 @@ Requires Claude Code v2.1.196 or later, git, python3 (standard library only) and
 Inside Claude Code:
 
 ```text
-/plugin marketplace add h102-log/handoff
-/plugin install handoff@handoff
+/plugin marketplace add h102-log/claude-code-tools
+/plugin install handoff@claude-code-tools
 ```
 
 | Command | What it does |
@@ -48,14 +48,15 @@ Inside Claude Code:
 Write a NAP, then `/clear` and resume in the new session (plan mode recommended). You can also just ask in plain
 words, e.g. "write a handoff" or "let's pick up where we left off". Korean works too (e.g. "인수인계 써 줘", "이어서 하자").
 
-To call it as `/handoff` instead, clone it as a personal skill rather than installing the plugin:
+To call it as `/handoff` instead, copy it in as a personal skill rather than installing the plugin:
 
 ```sh
-git clone https://github.com/h102-log/handoff.git ~/.claude/skills/handoff
+git clone https://github.com/h102-log/claude-code-tools.git
+cp -r claude-code-tools/handoff ~/.claude/skills/handoff
 ```
 
-To use it in one project only, clone it into that project's `.claude/skills/handoff` instead. To update:
-`git -C ~/.claude/skills/handoff pull`. The rest of this README writes the command as `/handoff`.
+To use it in one project only, copy it into that project's `.claude/skills/handoff` instead. To update:
+`git pull` the repository and copy the folder again. The rest of this README writes the command as `/handoff`.
 
 ## When to use it
 
@@ -260,8 +261,8 @@ Coming from 0.1.x: earlier NAPs stay in `handoff/` (`rN.md`). To continue one, p
 
 ## Uninstall
 
-- Plugin: `claude plugin uninstall handoff@handoff`, then `claude plugin marketplace remove handoff`
-- Direct clone: delete `~/.claude/skills/handoff` (or the project's `.claude/skills/handoff`)
+- Plugin: `claude plugin uninstall handoff@claude-code-tools`, then `claude plugin marketplace remove claude-code-tools`
+- Direct copy: delete `~/.claude/skills/handoff` (or the project's `.claude/skills/handoff`)
 - Each repository you used it in keeps the `.handoff/` folder in its main working tree. Delete it if you no longer
   need it. Version 0.1.x also left a `handoff/` folder and the line `/handoff/**/.*.files` in `.git/info/exclude`.
 
